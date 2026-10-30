@@ -43,7 +43,7 @@ call deactivate.bat
 rmdir /S /Q aiml
 uv venv aiml --python %py_version%
 call .\aiml\Scripts\activate.bat
-uv pip install coverage dask[dataframe] datashader graphviz h5py jax lxml matplotlib numba numpy openpyxl pandas pyarrow pydot PyQt5 pyqtgraph pytest pytest-cov pyyaml qtpy scikit-learn scipy seaborn spyder-kernels tblib tensorflow-cpu torch torchvision torchaudio tqdm urllib3
+uv pip install coverage dask[dataframe] datashader graphviz h5py jax lxml matplotlib numba numpy openpyxl pandas pyarrow pydot PyQt5 pyqtgraph pytest pytest-cov pyyaml qtpy scikit-learn scipy seaborn spyder-kernels tblib torch torchvision torchaudio tqdm urllib3
 uv pip freeze > requirements_windows_aiml.txt
 call deactivate.bat
 
@@ -57,6 +57,7 @@ call deactivate.bat
 rmdir /S /Q py315
 uv venv py315 --python 3.15
 call .\py315\Scripts\activate.bat
-uv pip install atlassian-python-api coverage datashader lxml matplotlib numba numpy openpyxl pandas pillow-heif polars pprofile PyQt5 pyqtgraph pytest pytest-cov pyyaml qtpy scipy spyder-kernels sympy tables tblib tqdm
+uv pip install atlassian-python-api coverage dask[dataframe] datashader lxml matplotlib numba numpy openpyxl pandas pillow-heif polars pprofile pyarrow PyQt5 pyqtgraph pytest pytest-cov pyyaml qtpy scipy spyder-kernels sympy tables tblib tqdm
+uv pip install --pre --extra-index-url https://pypi.anaconda.org/scientific-python-nightly-wheels/simple h5py
 uv pip freeze > requirements_windows_py315.txt
 call deactivate.bat
