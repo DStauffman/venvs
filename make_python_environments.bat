@@ -17,7 +17,7 @@ uv venv static --python %py_version%
 call .\static\Scripts\activate.bat
 uv pip install C:\Users\DStauffman\Downloads\h5py-3.17.0.dev0-cp315-abi3-win_amd64.whl
 REM uv pip install --pre --extra-index-url https://pypi.anaconda.org/scientific-python-nightly-wheels/simple h5py
-uv pip install black coverage h5py isort lxml matplotlib mypy numpy openpyxl pandas pandas-stubs pprofile pyarrow pylint pylint-exit pypdf PyQt5 PyQt5-Stubs pytest pytest-cov pyyaml qtpy ruff scipy scipy-stubs sympy tblib ty types-lxml types-openpyxl types-python-dateutil types-PyYAML types-toml
+uv pip install black coverage h5py isort lxml matplotlib mypy numpy openpyxl pandas pandas-stubs pprofile pyarrow pylint pylint-exit pypdf PySide6 pytest pytest-cov pyyaml qtpy ruff scipy scipy-stubs sympy tblib ty types-lxml types-openpyxl types-python-dateutil types-PyYAML types-toml
 uv pip freeze > requirements_windows_static.txt
 call deactivate.bat
 
@@ -26,7 +26,7 @@ uv venv everything --python %py_version%
 call .\everything\Scripts\activate.bat
 uv pip install C:\Users\DStauffman\Downloads\h5py-3.17.0.dev0-cp315-abi3-win_amd64.whl
 REM uv pip install --pre --extra-index-url https://pypi.anaconda.org/scientific-python-nightly-wheels/simple h5py
-uv pip install atlassian-python-api coverage dask[dataframe] datashader h5py lxml matplotlib numba numpy openpyxl pandas pillow-heif polars pprofile pyarrow PyQt5 pyqtgraph pytest pytest-cov pyyaml qtpy scipy spyder-kernels sympy tables tblib tqdm
+uv pip install atlassian-python-api coverage dask[dataframe] datashader h5py lxml matplotlib numba numpy openpyxl pandas pillow-heif polars pprofile pyarrow pyqtgraph PySide6 pytest pytest-cov pyyaml qtpy scipy spyder-kernels sympy tables tblib tqdm
 uv pip freeze > requirements_windows_everything.txt
 call deactivate.bat
 
@@ -51,7 +51,7 @@ uv venv aiml --python %py_version%
 call .\aiml\Scripts\activate.bat
 uv pip install C:\Users\DStauffman\Downloads\h5py-3.17.0.dev0-cp315-abi3-win_amd64.whl
 REM uv pip install --pre --extra-index-url https://pypi.anaconda.org/scientific-python-nightly-wheels/simple h5py
-uv pip install coverage dask[dataframe] datashader graphviz h5py jax lxml matplotlib numba numpy openpyxl pandas pyarrow pydot PyQt5 pyqtgraph pytest pytest-cov pyyaml qtpy scikit-learn scipy seaborn spyder-kernels tblib torch torchvision torchaudio tqdm urllib3
+uv pip install coverage dask[dataframe] datashader graphviz h5py jax lxml matplotlib numba numpy openpyxl pandas pyarrow pydot pyqtgraph PySide6 pytest pytest-cov pyyaml qtpy scikit-learn scipy seaborn spyder-kernels tblib torch torchvision torchaudio tqdm urllib3
 uv pip freeze > requirements_windows_aiml.txt
 call deactivate.bat
 
@@ -60,6 +60,6 @@ uv venv jaxl --python %py_version%
 call .\jaxl\Scripts\activate.bat
 uv pip install C:\Users\DStauffman\Downloads\h5py-3.17.0.dev0-cp315-abi3-win_amd64.whl
 REM uv pip install --pre --extra-index-url https://pypi.anaconda.org/scientific-python-nightly-wheels/simple h5py
-uv pip install h5py jax lxml matplotlib numpy openpyxl pandas PyQt5 pytest pyyaml qtpy scipy tblib
+uv pip install h5py jax lxml matplotlib numpy openpyxl pandas PySide6 pytest pyyaml qtpy scipy tblib
 uv pip freeze > requirements_windows_jaxl.txt
 call deactivate.bat

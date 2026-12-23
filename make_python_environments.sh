@@ -15,21 +15,21 @@ deactivate
 rm -rf static
 uv venv static --python $py_version
 source static/bin/activate
-uv pip install black coverage h5py isort lxml matplotlib mypy numpy openpyxl pandas pandas-stubs pprofile pyarrow pylint pylint-exit pypdf PyQt5 PyQt5-Stubs pytest pytest-cov pyyaml qtpy ruff scipy scipy-stubs sympy tblib ty types-lxml types-openpyxl types-python-dateutil types-PyYAML types-toml
+uv pip install black coverage h5py isort lxml matplotlib mypy numpy openpyxl pandas pandas-stubs pprofile pyarrow pylint pylint-exit pypdf PySide6 pytest pytest-cov pyyaml qtpy ruff scipy scipy-stubs sympy tblib ty types-lxml types-openpyxl types-python-dateutil types-PyYAML types-toml
 uv pip freeze > requirements_unix_static.txt
 deactivate
 
 rm -rf everything
 uv venv everything --python $py_version
 source everything/bin/activate
-uv pip install atlassian-python-api coverage dask[dataframe] datashader dotenv h5py lxml matplotlib numba numpy openpyxl pandas pillow-heif polars pprofile pyarrow PyQt5 pyqtgraph pytest pytest-cov pyyaml qtpy scipy spyder-kernels sympy tables tblib tqdm
+uv pip install atlassian-python-api coverage dask[dataframe] datashader dotenv h5py lxml matplotlib numba numpy openpyxl pandas pillow-heif polars pprofile pyarrow pyqtgraph PySide6 pytest pytest-cov pyyaml qtpy scipy spyder-kernels sympy tables tblib tqdm
 uv pip freeze > requirements_unix_everything.txt
 deactivate
 
 rm -rf spyder_ide
 uv venv spyder_ide --python $py_version
 source spyder_ide/bin/activate
-uv pip install spyder h5py numpy pandas polars tblib
+uv pip install spyder h5py numpy pandas polars pyarrow tblib
 uv pip freeze > requirements_unix_spyder_ide.txt
 deactivate
 
@@ -43,20 +43,20 @@ deactivate
 rm -rf aiml
 uv venv aiml --python $py_version
 source aiml/bin/activate
-uv pip install coverage dask[dataframe] datashader graphviz h5py jax lxml matplotlib numba numpy openpyxl pandas pyarrow pydot PyQt5 pyqtgraph pytest pytest-cov pyyaml qtpy scikit-learn scipy seaborn spyder-kernels tblib tensorflow-cpu torch torchvision torchaudio tqdm urllib3
+uv pip install coverage dask[dataframe] datashader graphviz h5py jax lxml matplotlib numba numpy openpyxl pandas pyarrow pydot pyqtgraph PySide6 pytest pytest-cov pyyaml qtpy scikit-learn scipy seaborn spyder-kernels tblib torch torchvision torchaudio tqdm urllib3
 uv pip freeze > requirements_unix_aiml.txt
 deactivate
 
 rm -rf jaxl
 uv venv jaxl --python $py_version
 source jaxl/bin/activate
-uv pip install h5py jax lxml matplotlib numpy openpyxl pandas PyQt5 pytest pyyaml qtpy scipy tblib
+uv pip install h5py jax lxml matplotlib numpy openpyxl pandas PySide6 pytest pyyaml qtpy scipy tblib
 uv pip freeze > requirements_unix_jaxl.txt
 deactivate
 
 rm -rf py315
 uv venv py315 --python 3.15
 source py315/bin/activate
-uv pip install atlassian-python-api coverage datashader lxml matplotlib numba numpy openpyxl pandas pillow-heif polars pprofile PyQt5 pyqtgraph pytest pytest-cov pyyaml qtpy scipy spyder-kernels sympy tables tblib tqdm
+uv pip install atlassian-python-api coverage datashader lxml matplotlib numba numpy openpyxl pandas pillow-heif polars pprofile pyqtgraph PySide6 pytest pytest-cov pyyaml qtpy scipy spyder-kernels sympy tables tblib tqdm
 uv pip freeze > requirements_unix_py315.txt
 deactivate

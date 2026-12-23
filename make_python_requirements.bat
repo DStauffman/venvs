@@ -41,21 +41,21 @@ call deactivate.bat
 rmdir /S /Q static314
 uv venv static314 --python 3.14
 call .\static314\Scripts\activate.bat
-uv pip install black coverage h5py isort lxml matplotlib mypy numpy openpyxl pandas pandas-stubs pprofile pyarrow pylint pylint-exit pypdf PyQt5 PyQt5-Stubs pytest pytest-cov pyyaml qtpy ruff scipy scipy-stubs sympy tblib ty types-lxml types-openpyxl types-python-dateutil types-PyYAML types-toml
+uv pip install black coverage h5py isort lxml matplotlib mypy numpy openpyxl pandas pandas-stubs pprofile pyarrow pylint pylint-exit pypdf PySide6 pytest pytest-cov pyyaml qtpy ruff scipy scipy-stubs sympy tblib ty types-lxml types-openpyxl types-python-dateutil types-PyYAML types-toml
 uv pip freeze > requirements_static314.txt
 call deactivate.bat
 
 rmdir /S /Q everything314
 uv venv everything314 --python 3.14
 call .\everything314\Scripts\activate.bat
-uv pip install atlassian-python-api coverage dask[dataframe] datashader h5py lxml matplotlib numba numpy openpyxl pandas pillow-heif polars pprofile pyarrow PyQt5 pyqtgraph pytest pytest-cov pyyaml qtpy scipy spyder-kernels sympy tables tblib tqdm
+uv pip install atlassian-python-api coverage dask[dataframe] datashader h5py lxml matplotlib numba numpy openpyxl pandas pillow-heif polars pprofile pyarrow pyqtgraph PySide6 pytest pytest-cov pyyaml qtpy scipy spyder-kernels sympy tables tblib tqdm
 uv pip freeze > requirements_everything314.txt
 call deactivate.bat
 
 rmdir /S /Q spyder_ide314
 uv venv spyder_ide314 --python 3.14
 call .\spyder_ide314\Scripts\activate.bat
-uv pip install spyder h5py numpy pandas polars tblib
+uv pip install spyder h5py numpy pandas polars pyarrow tblib
 uv pip freeze > requirements_spyder314_ide.txt
 call deactivate.bat
 
@@ -69,14 +69,14 @@ call deactivate.bat
 rmdir /S /Q aiml314
 uv venv aiml314 --python 3.14
 call .\aiml314\Scripts\activate.bat
-uv pip install coverage dask[dataframe] datashader graphviz h5py jax lxml matplotlib numba numpy openpyxl pandas pyarrow pydot PyQt5 pyqtgraph pytest pytest-cov pyyaml qtpy scikit-learn scipy REM seaborn spyder-kernels tblib tensorflow-cpu torch torchvision torchaudio tqdm urllib3
+uv pip install coverage dask[dataframe] datashader graphviz h5py jax lxml matplotlib numba numpy openpyxl pandas pyarrow pydot pyqtgraph PySide6 pytest pytest-cov pyyaml qtpy scikit-learn scipy seaborn spyder-kernels tblib torch torchvision torchaudio tqdm urllib3
 uv pip freeze > requirements_aiml314.txt
 call deactivate.bat
 
 rmdir /S /Q jaxl314
 uv venv jaxl314 --python 3.14
 call .\jaxl314\Scripts\activate.bat
-uv pip install h5py jax lxml matplotlib numpy openpyxl pandas PyQt5 pytest pyyaml qtpy scipy tblib
+uv pip install h5py jax lxml matplotlib numpy openpyxl pandas PySide6 pytest pyyaml qtpy scipy tblib
 uv pip freeze > requirements_jaxl314.txt
 call deactivate.bat
 
